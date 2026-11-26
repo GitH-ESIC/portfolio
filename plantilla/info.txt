@@ -1,0 +1,10 @@
+Información necesaria:
+
+- Autor/Autores y fecha
+
+- Imagen de portada: Depende de la proporción puede ser de 500 px de ancho y el alto que necesite. También puede ser mas ancha si es necesario.
+
+- Video: 500px de ancho y de alto menos de 800px para que no se salga de la imagen
+
+- .html: Se integra el texto descriptvo y el video
+
